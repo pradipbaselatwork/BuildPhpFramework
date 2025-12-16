@@ -1,0 +1,16 @@
+{
+    "name": "miracle-43/build-php-framework",
+    "autoload": {
+        "psr-4": {
+            "app\\": "./"
+        }
+    },
+    "authors": [
+        {
+            "name": "PradipBasel",
+            "email": "pradip_mi@yonefu.info"
+        }
+    ],
+ 
+    "require": {}
+}
